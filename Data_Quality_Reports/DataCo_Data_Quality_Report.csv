@@ -1,0 +1,54 @@
+Column,Missing Values,Missing Percent,Data Type
+Type,0,0.0,str
+Days for shipping (real),0,0.0,int64
+Days for shipment (scheduled),0,0.0,int64
+Benefit per order,0,0.0,float64
+Sales per customer,0,0.0,float64
+Delivery Status,0,0.0,str
+Late_delivery_risk,0,0.0,int64
+Category Id,0,0.0,int64
+Category Name,0,0.0,str
+Customer City,0,0.0,str
+Customer Country,0,0.0,str
+Customer Email,0,0.0,str
+Customer Fname,0,0.0,str
+Customer Id,0,0.0,int64
+Customer Lname,8,0.0,str
+Customer Password,0,0.0,str
+Customer Segment,0,0.0,str
+Customer State,0,0.0,str
+Customer Street,0,0.0,str
+Customer Zipcode,3,0.0,float64
+Department Id,0,0.0,int64
+Department Name,0,0.0,str
+Latitude,0,0.0,float64
+Longitude,0,0.0,float64
+Market,0,0.0,str
+Order City,0,0.0,str
+Order Country,0,0.0,str
+Order Customer Id,0,0.0,int64
+order date (DateOrders),0,0.0,datetime64[us]
+Order Id,0,0.0,int64
+Order Item Cardprod Id,0,0.0,int64
+Order Item Discount,0,0.0,float64
+Order Item Discount Rate,0,0.0,float64
+Order Item Id,0,0.0,int64
+Order Item Product Price,0,0.0,float64
+Order Item Profit Ratio,0,0.0,float64
+Order Item Quantity,0,0.0,int64
+Sales,0,0.0,float64
+Order Item Total,0,0.0,float64
+Order Profit Per Order,0,0.0,float64
+Order Region,0,0.0,str
+Order State,0,0.0,str
+Order Status,0,0.0,str
+Order Zipcode,155679,86.24,float64
+Product Card Id,0,0.0,int64
+Product Category Id,0,0.0,int64
+Product Description,180519,100.0,float64
+Product Image,0,0.0,str
+Product Name,0,0.0,str
+Product Price,0,0.0,float64
+Product Status,0,0.0,int64
+shipping date (DateOrders),0,0.0,datetime64[us]
+Shipping Mode,0,0.0,str

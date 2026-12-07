@@ -1,0 +1,11 @@
+Issue,Finding,Decision,Status
+Exact duplicate rows,0 duplicates,No rows removed,Passed
+Order Item Id uniqueness,0 duplicate item IDs,"Retain all 180,519 rows",Passed
+Date columns,Previously validated; 0 parsing failures,Standardized date columns in cleaned master,Passed
+Product Description,100% missing,Excluded from analysis-ready candidate; retained in master,Documented
+Customer Email and Customer Password,Previously identified as masked/constant values,Excluded from analysis-ready candidate; retained in master,Documented
+Order Zipcode,"155,679 missing values",Missing values retained; assess suitability before geographic analysis,Requires consideration
+Customer Lname,8 missing values,Missing values retained; no values invented,Documented
+Customer Zipcode,3 missing values,Missing values retained; no values invented,Documented
+Order Item Profit Ratio,"6,301 values outside the -1 to 1 range",Flagged for review; original values unchanged,Requires business validation
+Tokenized access logs,Separate dataset; duplicate events require interpretation,Not merged or deduplicated as part of this release,Separate analysis

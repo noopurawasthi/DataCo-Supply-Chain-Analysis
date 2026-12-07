@@ -1,0 +1,9 @@
+Decision_ID,Area,Action,Reason,Impact,Status
+CLN-001,Source preservation,Retained original source dataset separately,Maintain traceability and preserve source data,Original data remains available for reference,Documented
+CLN-002,Analysis-ready columns,Excluded Product Description,Column was entirely missing,Removed from analysis-ready candidate,Documented
+CLN-003,Sensitive or unnecessary fields,Excluded Customer Email and Customer Password,Not required for the planned analytics,Excluded from analysis-ready candidate,Documented
+CLN-004,Profit ratio quality,Added Profit Ratio Review Flag,Identify unusual profit ratio values for review,"6,301 rows flagged; original values retained",Documented
+CLN-005,Missing values,Documented missing zipcode and surname values,Avoid unsupported imputation,Missing values retained and reported,Documented
+CLN-006,Negative profit,Retained negative profit values,Negative values are not automatically errors,"33,784 rows require business definition review",Review required
+CLN-007,Duplicate records,Validated exact duplicate rows,Check for duplicate records,0 exact duplicate rows found,Passed
+CLN-008,Date validation,Parsed date columns and checked chronology,Confirm dates are usable and shipping is not before ordering,0 parsing failures and 0 chronology violations reported,Passed
