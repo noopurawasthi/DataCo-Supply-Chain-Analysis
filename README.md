@@ -87,15 +87,38 @@ The data quality assessment identified the following:
 
 These observations were documented as part of the data quality assessment process.
 
+
 ## Dashboard Preview
 
-The Power BI dashboard screenshots are available in the `Dashboard_Screenshots` folder.
+The Power BI dashboard presents supply chain performance through eight analytical views.
 
-### Executive Dashboard
+### 1. Executive Dashboard
+![Executive Dashboard](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/executive%20dashboard.jpeg)
 
-![Executive Dashboard](Dashboard_Screenshots/executive%20dashboard.jpeg)
+### 2. Sales Performance Analysis
+![Sales Performance Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/sales%20performance%20analysis.jpeg)
 
-The complete interactive Power BI report is available as:
+### 3. Product Performance Analysis
+![Product Performance Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/product%20performance%20analysis.jpeg)
+
+### 4. Customer Market Analysis
+![Customer Market Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/customer%20market%20analysis.jpeg)
+
+### 5. Order and Fulfillment Analysis
+![Order and Fulfillment Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/order%20and%20fullfillment%20analysis.jpeg)
+
+### 6. Delivery and Logistics Analysis
+![Delivery and Logistics Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/delivery%20and%20logistic%20analysis.jpeg)
+
+### 7. Drill-Through Analysis
+![Drill Through Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/drill%20through.jpeg)
+
+### 8. Security and Access Log Analysis
+![Security and Access Log Analysis](https://github.com/noopurawasthi/DataCo-Supply-Chain-Analysis/raw/main/Dashboard_Screenshots/security%20and%20access%20log%20analysis.jpeg)
+
+### Interactive Power BI Report
+
+The complete interactive Power BI report is available in the repository:
 
 `DataCo Project.pbix`
 
