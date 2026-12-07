@@ -91,6 +91,10 @@ These observations were documented as part of the data quality assessment proces
 
 The Power BI dashboard screenshots are available in the `Dashboard_Screenshots` folder.
 
+### Executive Dashboard
+
+![Executive Dashboard](Dashboard_Screenshots/executive%20dashboard.jpeg)
+
 The complete interactive Power BI report is available as:
 
 `DataCo Project.pbix`
